@@ -24,17 +24,18 @@ const projects = [
     githubUrl: "https://github.com/Behrad777/Aisle",
   },
   {
-    title: " SonicTick",
+    title: " Multi-Carlo",
     description:
-      "A deterministic low latency market data ingestion, order book, feature, and replay platform built in C++20 with kdb+ analytics",
+      "CUDA-accelerated Monte Carlo simulator that estimates the fair value of European options using a geometric Brownian motion model",
     tech: [
-      "C++20",
-      "kdb+ (q)",
-      "Linux",
-      "Lock-Free Concurrency",
-      "Zero-Copy Networking",
+      "CUDA",
+      "C++17",
+      "RTX 2080 Ti",
+      "HPC",
     ],
-    status: "in_progress",
+    status: "completed",
+    githubUrl: "https://github.com/Behrad777/CUDA",
+
   },
   {
     title: "[Redacted]",
